@@ -1,0 +1,39 @@
+/* E-Rechnung anzeigen – Darstellung, auf .erv begrenzt, damit das Theme unberührt bleibt. */
+.erv{--erv-ink:#14211c;--erv-muted:#66746e;--erv-card:#fff;--erv-line:#e3ded3;--erv-green:#1f5b45;--erv-green-2:#2f7a5d;--erv-soft:#eaf1ec;--erv-radius:14px;margin:1.2em 0}
+.erv *{box-sizing:border-box}
+.erv .klein{font-size:.88rem;color:var(--erv-muted)}
+.erv .drop{display:block;border:2px dashed var(--erv-green-2);border-radius:var(--erv-radius);background:var(--erv-card);padding:28px 18px;text-align:center;cursor:pointer;margin:0 0 .6em}
+.erv .drop.ueber{background:var(--erv-soft)}
+.erv .drop b{display:block;font-size:1.15rem;color:var(--erv-ink)}
+.erv .drop span{color:var(--erv-muted);font-size:.92rem}
+.erv .erv-knoepfe button{background:var(--erv-green);color:#fff;border:0;border-radius:10px;padding:9px 16px;font:inherit;cursor:pointer;margin:0 .4em .4em 0}
+.erv [hidden]{display:none!important}
+.erv #er-meldung.fehler{background:#fbecea;color:#a3361c;padding:10px 14px;border-radius:10px}
+.erv .rg{background:#fff;color:#14211c;border:1px solid var(--erv-line);border-radius:var(--erv-radius);padding:28px;margin:1.2em 0;font-size:.95rem;line-height:1.5}
+.erv .rg h3{margin:0 0 4px;font-size:1.35rem}
+.erv .rg .kopf{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:18px}
+.erv .rg .parteien{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:16px 0}
+.erv .rg .partei{overflow-wrap:anywhere;background:var(--erv-soft);border-radius:10px;padding:12px 14px;line-height:1.45}
+.erv .rg .partei small{display:block;font-weight:700;color:var(--erv-muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
+.erv .rg dl{display:grid;grid-template-columns:auto 1fr;gap:3px 14px;margin:0}
+.erv .rg dt{color:var(--erv-muted)}.erv .rg dd{margin:0}
+.erv .rg table{width:100%;border-collapse:collapse;margin:14px 0}
+.erv .rg th,.erv .rg td{padding:7px 8px;border-bottom:1px solid var(--erv-line);text-align:left;vertical-align:top}
+.erv .rg th{font-size:.82rem;color:var(--erv-muted)}
+.erv .rg td.z,.erv .rg th.z{text-align:right;white-space:nowrap}
+.erv .tabwrap{overflow-x:auto}
+.erv .rg .summen{margin-left:auto;max-width:380px}
+.erv .rg .summen td{border:0;padding:3px 8px}
+.erv .rg .summen tr.end td{font-weight:700;font-size:1.05rem;border-top:2px solid var(--erv-ink)}
+.erv .pruef{list-style:none;padding:0;margin:10px 0}
+.erv .pruef li{overflow-wrap:anywhere;padding:7px 10px 7px 34px;border-radius:8px;margin:4px 0;position:relative}
+.erv .pruef li::before{position:absolute;left:10px;top:7px;font-weight:700}
+.erv .pruef .ok{background:#eef6f0}.erv .pruef .ok::before{content:"✓";color:#1f5b45}
+.erv .pruef .warning{background:#fdf5e6}.erv .pruef .warning::before{content:"!";color:#9a6a12}
+.erv .pruef .error{background:#fbecea}.erv .pruef .error::before{content:"✗";color:#a3361c}
+.erv .pruef small{color:var(--erv-muted)}
+.erv .bilanz{display:flex;gap:10px;flex-wrap:wrap;margin:8px 0}
+.erv .bilanz span{padding:6px 12px;border-radius:999px;font-weight:700;font-size:.9rem}
+.erv .anh a{margin-right:12px;color:var(--erv-green)}
+@media (max-width:620px){.erv .rg{padding:16px}.erv .rg .parteien{grid-template-columns:1fr}}
+@media print{.erv .nicht-drucken,.erv #er-meldung{display:none!important}.erv .rg{border:0;padding:0}}
